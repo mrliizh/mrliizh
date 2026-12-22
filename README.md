@@ -1,3 +1,10 @@
+<a href="https://github.com/mrliizh?tab=repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mrliizh/mrliizh/main/assets/night.svg">
+    <img src="https://raw.githubusercontent.com/mrliizh/mrliizh/main/assets/sunset.svg" width="100%" alt="mrliizh · 像素海岸，点击查看公开仓库">
+  </picture>
+</a>
+
 ## 你好，我是 mrliizh 👋
 
 AI 产品经理
